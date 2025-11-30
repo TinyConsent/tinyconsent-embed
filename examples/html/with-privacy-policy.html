@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TinyConsent with Privacy Policy Example</title>
+  
+  <!-- TinyConsent Cookie Banner -->
+  <script src="https://scripts.tinyconsent.com/api/scripts/YOUR_SCRIPT_ID" async></script>
+  
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    .privacy-embed {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 2rem;
+      margin: 2rem 0;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #ddd;
+    }
+    footer a {
+      margin-right: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Website</h1>
+  <p>Welcome to my website with integrated cookie consent and privacy policy.</p>
+  
+  <h2>Our Privacy Policy</h2>
+  <div class="privacy-embed">
+    <!-- 
+      Embed your TinyConsent privacy policy
+      Generate at: https://tinyconsent.com/privacy-policy-generator
+    -->
+    <iframe 
+      src="https://tinyconsent.com/api/privacy-policies/YOUR_POLICY_ID/display" 
+      width="100%" 
+      height="600" 
+      frameborder="0"
+      title="Privacy Policy"
+    ></iframe>
+  </div>
+  
+  <p>
+    Or link directly to your hosted policy: 
+    <a href="https://tinyconsent.com/api/privacy-policies/YOUR_POLICY_ID/display">
+      View Privacy Policy
+    </a>
+  </p>
+  
+  <footer>
+    <a href="https://tinyconsent.com">Powered by TinyConsent</a>
+    <a href="https://tinyconsent.com/privacy-policy-generator">Create Your Policy</a>
+  </footer>
+</body>
+</html>
+
